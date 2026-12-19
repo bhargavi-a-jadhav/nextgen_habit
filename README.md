@@ -1,17 +1,25 @@
-# nextgen_habit
 
-A new Flutter project.
+# Quantum Habit System (`nextgen_habit`)
 
-## Getting Started
+My first hands-on experiment building an app with **Flutter** and **Dart**. I built this as a trial project to understand how Flutter apps are structured, styled, and run before moving on to a more advanced web version.
 
-This project is a starting point for a Flutter application.
+## What It Includes
+- Dark Material 3 theme (`deepPurple` seed color)
+- Category filter chips (`Mind`, `Body`, `Career`)
+- Input field to add new habit chain items (`Link new chain objective...`)
+- Habit list with streak counters (such as `Morning Meditation`, `Weight Training Workout`, and `Core Architecture Review`)
+- Local storage setup using `shared_preferences`
 
-A few resources to get you started if this is your first Flutter project:
+## What I Learned
+- Navigating a Flutter project folder (`lib/main.dart`, `pubspec.yaml`, platform folders)
+- Installing packages with `flutter pub get` and launching builds on Chrome
+- Initializing Git and pushing a project from PowerShell to GitHub
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Run Locally
+```bash
+flutter pub get
+flutter run -d chrome
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Status
+Archived learning trial.
